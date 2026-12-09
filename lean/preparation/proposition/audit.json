@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Sites outside the box have membership zero. The whole box is used for centers. The n = 0 value of the probability expression has no effect on the limit at infinity.",
+      "clause": "box-and-translational-partition",
+      "conclusion": "The existence and uniqueness predicate is equivalent to the disjoint covering by S+t. Filtering the powerset includes each qualifying subset once.",
+      "definitions": "Section 1 gives the one-based coordinate box and a partition of the entire lattice by translates of one finite subset. Section 3 observes the occupancy field in a fixed-radius ball about an independent uniform center.",
+      "dependencies": "The frozen proposition uses the two stated Mathlib modules for finite products and real limits. The paper supplies density concentration in Remark 4 and a lower-bound tile family in Section 2.1.",
+      "hypotheses": "The box imposes 1 ≤ coordinate ≤ n in each of d integer coordinates. Translation vectors and the points to be covered range over the whole lattice.",
+      "nonvacuity": "For positive n and d the all-ones point belongs to the box. Its singleton tiles by all lattice translations. The product sample space is therefore nonempty.",
+      "quantifiers": "For a given subset there exists one set of translation vectors such that each point of the entire lattice has a unique tile translation.",
+      "scope_and_credit": "This is Conjecture 5 for the uniform law over all tiles and all fixed dimensions and radii. Conjecture 6 concerns enumeration, and Question 7 concerns maximum component size at potentially growing scales. Itai Benjamini, Gady Kozma and Elad Tzalik pose Conjecture 5 in arXiv:2303.07956v2, Section 3, p. 5. The journal version retains it on printed p. 6. The March 2023 v1 already contains a less explicit version of Conjecture 5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Sites outside the box have membership zero. The whole box is used for centers. The n = 0 value of the probability expression has no effect on the limit at infinity.",
+      "clause": "uniform-independent-sampling",
+      "conclusion": "The probability of a pattern is the real-valued matching count divided by the cardinality of the Cartesian product.",
+      "definitions": "A uniform element of the Cartesian product is precisely an independent pair of uniform draws from its factors.",
+      "dependencies": "The frozen proposition uses the two stated Mathlib modules for finite products and real limits. The paper supplies density concentration in Remark 4 and a lower-bound tile family in Section 2.1.",
+      "hypotheses": "A tile is sampled as a subset, regardless of how many translation sets certify that subset.",
+      "nonvacuity": "For positive n and d the all-ones point belongs to the box. Its singleton tiles by all lattice translations. The product sample space is therefore nonempty.",
+      "quantifiers": "For each positive n, the center and tile range over their entire finite sets, with the uniform product measure.",
+      "scope_and_credit": "This is Conjecture 5 for the uniform law over all tiles and all fixed dimensions and radii. Conjecture 6 concerns enumeration, and Question 7 concerns maximum component size at potentially growing scales. Itai Benjamini, Gady Kozma and Elad Tzalik pose Conjecture 5 in arXiv:2303.07956v2, Section 3, p. 5. The journal version retains it on printed p. 6. The March 2023 v1 already contains a less explicit version of Conjecture 5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Sites outside the box have membership zero. The whole box is used for centers. The n = 0 value of the probability expression has no effect on the limit at infinity.",
+      "clause": "fixed-radius-window",
+      "conclusion": "This matches the fixed-window assertion under the stated ball convention. Occupancy at each offset is membership of x+u in S.",
+      "definitions": "Every point of the closed lattice l1-ball has each coordinate between −r and r. The coordinate box filtered by the l1 condition therefore gives the entire finite ball.",
+      "dependencies": "The frozen proposition uses the two stated Mathlib modules for finite products and real limits. The paper supplies density concentration in Remark 4 and a lower-bound tile family in Section 2.1.",
+      "hypotheses": "Any fixed finite lattice window lies in some ball for any fixed norm. Positive integer radii are cofinal and the law on a finite subset is a finite marginal of the law on a containing ball.",
+      "nonvacuity": "For positive n and d the all-ones point belongs to the box. Its singleton tiles by all lattice translations. The product sample space is therefore nonempty.",
+      "quantifiers": "The dimension and radius are fixed before taking the n limit. The radius is a positive natural in Lean.",
+      "scope_and_credit": "This is Conjecture 5 for the uniform law over all tiles and all fixed dimensions and radii. Conjecture 6 concerns enumeration, and Question 7 concerns maximum component size at potentially growing scales. Itai Benjamini, Gady Kozma and Elad Tzalik pose Conjecture 5 in arXiv:2303.07956v2, Section 3, p. 5. The journal version retains it on printed p. 6. The March 2023 v1 already contains a less explicit version of Conjecture 5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Sites outside the box have membership zero. The whole box is used for centers. The n = 0 value of the probability expression has no effect on the limit at infinity.",
+      "clause": "joint-product-limit",
+      "conclusion": "Point probabilities determine convergence in law on the finite pattern space. Their limiting products specify the full joint Bernoulli law.",
+      "definitions": "The probability counts pairs satisfying all Boolean membership tests simultaneously. The target product gives an occupied coordinate weight 1/3 and a vacant coordinate weight 2/3.",
+      "dependencies": "The frozen proposition uses the two stated Mathlib modules for finite products and real limits. The paper supplies density concentration in Remark 4 and a lower-bound tile family in Section 2.1.",
+      "hypotheses": "Each ball is a fixed finite type for the limit in n. There is no restriction on the arrangement of occupied sites or on which tiles may contribute.",
+      "nonvacuity": "For positive n and d the all-ones point belongs to the box. Its singleton tiles by all lattice translations. The product sample space is therefore nonempty.",
+      "quantifiers": "For all d,r ≥ 1 and every Boolean pattern on the ball, the probability tends to the corresponding product value as n tends to infinity.",
+      "scope_and_credit": "This is Conjecture 5 for the uniform law over all tiles and all fixed dimensions and radii. Conjecture 6 concerns enumeration, and Question 7 concerns maximum component size at potentially growing scales. Itai Benjamini, Gady Kozma and Elad Tzalik pose Conjecture 5 in arXiv:2303.07956v2, Section 3, p. 5. The journal version retains it on printed p. 6. The March 2023 v1 already contains a less explicit version of Conjecture 5.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7631c298d645f3892d06d8074b45be86704d06a2cdb74c4f7690bddb482475a4",
+  "repository": "lean4human/L4H-20261209-040854-1E5A-BKTRandomTileLocalLimit",
+  "reviewer_operation": "site-review-FWXgRdotLSP3qaws95duWZbR-nIztg2YOTiZXDGA7W4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen English and Chinese statements and formal target agree with the positive fixed parameters, whole-box uniform center, independent all-tiles uniform law, unrestricted lattice translations, shifted occupancy and joint Bernoulli limit of the fixed source. The unique-translate condition is the disjoint union of Section 1. Finite patterns give pointwise probability convergence equivalent to the asserted convergence in law. The norm convention and integer radii preserve the assertion through finite restriction, and the n = 0 expression does not alter the limit. The generated preparation target, the publication input and the formal target are byte-identical. The formal target elaborated independently in the frozen Lean and Mathlib environment.",
+  "source_digest": "e3deaeaebc028f51d415ee62ad52401fd586fb80b90dbb60d427f903bcddd0eb",
+  "target_id": "proposition"
+}
